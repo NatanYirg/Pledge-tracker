@@ -9,3 +9,5 @@ export const api = axios.create({
 
 export const getAllFollowUps = () => api.get('/getAllFollowUps');
 export const getAllPledges = () => api.get('/getAllPledges');
+
+//export const getAllPledges = () => api.get('/getAllPledges');
